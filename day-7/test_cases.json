@@ -1,0 +1,36 @@
+[
+    {
+        "id": "TC_001",
+        "title": "Verify login successful with valid credentials",
+        "precondition": "User should be registered",
+        "steps": [
+            "open the application",
+            "Enter valid username and password",
+            "Click on login button"
+        ],
+        "expected_result": "User should be logged in successfully"
+    },
+    {
+        "id": "TC_002",
+        "title": "Verify login unsuccessful with invalid credentials",
+        "precondition": "User should be registered",
+        "steps": [
+            "open the application",
+            "Enter invalid username and password",
+            "Click on login button"
+        ],
+        "expected_result": "User should not be logged in and error message should be displayed"
+    },
+    {
+        "id": "TC_003",
+        "title": "Verify password reset functionality",
+        "precondition": "User should be registered",
+        "steps": [
+            "open the application",
+            "Click on forgot password link",
+            "Enter registered email address",
+            "Click on reset password button"
+        ],
+        "expected_result": "User should receive a password reset email"
+    }
+]
