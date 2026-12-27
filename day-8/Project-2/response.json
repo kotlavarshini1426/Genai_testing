@@ -1,0 +1,311 @@
+[
+    {
+        "id": "TC_001",
+        "Scenario": "Product General Details Update",
+        "title": "Verify updating general product attributes (Name, Size, Colour, Cost, Quality) with valid data",
+        "precondition": "Seller is logged into Seller Dashboard with edit permissions for active products.",
+        "test_data": "Product Name: 'Raymond Slim Fit Formal Shirt', Size: '42', Colour: 'Sky Blue', Cost: '₹1,499.00', Quality: 'Premium Grade Cotton'",
+        "steps": [
+            "Navigate to Inventory/Product Management module.",
+            "Search and select the target product.",
+            "Click on 'Edit Product' button.",
+            "Update Name, Size, Colour, Cost, and Quality fields with valid test data.",
+            "Click on 'Save Changes' button.",
+            "Navigate to the product display page (PDP) on the storefront."
+        ],
+        "expected_result": "Product details should be saved successfully in the backend and updated attributes (Name, Size, Colour, Cost, Quality) must accurately reflect on the storefront PDP.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_002",
+        "Scenario": "Electronic Product Details Update",
+        "title": "Verify updating electronic product specific attributes (RAM, Storage, Battery Capacity)",
+        "precondition": "An electronic product exists in the catalog under 'Smartphones' category.",
+        "test_data": "RAM: '8 GB', Storage: '128 GB', Battery Capacity: '5000 mAh'",
+        "steps": [
+            "Access the product edit page for the designated smartphone.",
+            "Locate the 'Technical Specifications' section.",
+            "Update RAM to '8 GB', Storage to '128 GB', and Battery Capacity to '5000 mAh'.",
+            "Click on 'Save & Publish'.",
+            "Open the customer-facing PDP."
+        ],
+        "expected_result": "Electronic specification changes must be saved without error and clearly visible under the 'Specifications' tab on the storefront.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_003",
+        "Scenario": "Product Description Update",
+        "title": "Verify product description can be updated in simple English within 1000 words",
+        "precondition": "Product edit page is open.",
+        "test_data": "Description: 250 words describing fabric, wash care, and fit in simple, clear English.",
+        "steps": [
+            "Enter a 250-word text written in plain English into the 'Product Description' field.",
+            "Submit the update by clicking 'Save'.",
+            "Verify the description on the Admin preview and customer-facing PDP."
+        ],
+        "expected_result": "The description should be accepted, formatted properly, and displayed accurately on the product page.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_004",
+        "Scenario": "Multilingual Description Display",
+        "title": "Verify product description displays in the language selected by the customer",
+        "precondition": "Product has descriptions configured in English and Hindi. User is on the customer storefront.",
+        "test_data": "Language selections: 'English', 'Hindi'; Hindi Description: 'यह एक प्रीमियम कॉटन शर्ट है'",
+        "steps": [
+            "Open the product display page in default English.",
+            "Verify English description is displayed.",
+            "Switch the application language toggle to 'Hindi'.",
+            "Observe the Product Description section."
+        ],
+        "expected_result": "Product description must instantly translate/switch and display in Hindi as per the user's selected language preference.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_005",
+        "Scenario": "Inventory and Availability Status",
+        "title": "Verify availability status updates to 'Out of Stock' when stock quantity is reduced to zero",
+        "precondition": "Product is currently marked 'In Stock' with quantity > 0.",
+        "test_data": "Stock Quantity: '0'",
+        "steps": [
+            "Navigate to the Inventory section of the product.",
+            "Update the 'Available Stock Quantity' field to 0.",
+            "Click 'Update Inventory'.",
+            "Load the product display page as an end customer."
+        ],
+        "expected_result": "Product status must automatically change to 'Out of Stock', and the 'Buy Now' / 'Add to Cart' buttons should be disabled.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_006",
+        "Scenario": "Inventory and Availability Status",
+        "title": "Verify availability status switches back to 'In Stock' when quantity is updated from zero to positive",
+        "precondition": "Product is currently 'Out of Stock' with 0 inventory.",
+        "test_data": "Stock Quantity: '25'",
+        "steps": [
+            "Navigate to the Inventory edit page.",
+            "Update stock quantity from 0 to 25.",
+            "Save the changes.",
+            "Refresh the product page on the customer app."
+        ],
+        "expected_result": "Product availability should display 'In Stock' and 'Add to Cart' button should become enabled.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_007",
+        "Scenario": "Pricing Update",
+        "title": "Verify updating product cost with valid decimal values and currency formatting",
+        "precondition": "Product exists with old cost ₹999.00.",
+        "test_data": "New Cost: '1249.50'",
+        "steps": [
+            "Navigate to the pricing section of the product.",
+            "Input '1249.50' in the Selling Price field.",
+            "Click 'Save'.",
+            "View product on storefront."
+        ],
+        "expected_result": "The cost should update and render accurately with the Indian Rupee symbol as '₹1,249.50'.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_008",
+        "Scenario": "Quality Grade Update",
+        "title": "Verify updating product quality certification and grade details",
+        "precondition": "Product edit page is open.",
+        "test_data": "Quality Grade dropdown: 'BIS Certified - Grade A'",
+        "steps": [
+            "Select 'BIS Certified - Grade A' from the Quality drop-down menu.",
+            "Click 'Save Product Details'.",
+            "Check product specifications table on the PDP."
+        ],
+        "expected_result": "Quality badge or specification must display 'BIS Certified - Grade A' on the PDP.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_009",
+        "Scenario": "Product Description Boundary",
+        "title": "Verify updating product description at maximum boundary limit of exactly 1000 words",
+        "precondition": "Product edit form is open.",
+        "test_data": "A text sample containing exactly 1000 simple English words.",
+        "steps": [
+            "Paste the 1000-word text into the Product Description field.",
+            "Check the word counter indicator.",
+            "Click 'Save'.",
+            "Verify storefront display."
+        ],
+        "expected_result": "Word counter indicates 1000/1000 words, changes save successfully, and full text displays without truncation.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_010",
+        "Scenario": "Product Name Length Boundary",
+        "title": "Verify updating product name within allowable minimum and maximum character limits",
+        "precondition": "Product edit form is accessible.",
+        "test_data": "Valid Name: 'boAt Rockerz 450 Bluetooth On-Ear Headphone with Mic'",
+        "steps": [
+            "Update the Product Name field with 52 characters (within limits 3-150 chars).",
+            "Click 'Save'.",
+            "Check the listing title on catalog search and product page."
+        ],
+        "expected_result": "Product name is updated and formatted properly without layout distortion across all views.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_011",
+        "Scenario": "Bulk Attribute Update",
+        "title": "Verify simultaneous update of general and electronic attributes in a single submission",
+        "precondition": "Electronics category product loaded in edit mode.",
+        "test_data": "Name: 'OnePlus Nord CE 3', Colour: 'Aqua Surge', RAM: '12 GB', Storage: '256 GB', Battery: '5000 mAh', Cost: '₹24,999'",
+        "steps": [
+            "Update Name, Colour, RAM, Storage, Battery Capacity, and Cost simultaneously.",
+            "Click 'Save All Changes'.",
+            "Verify response and view PDP."
+        ],
+        "expected_result": "All updated fields should be saved in an atomic transaction and correctly reflected across the UI.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_012",
+        "Scenario": "Variant Attributes Update",
+        "title": "Verify updating product size and colour variants preserves correct SKU mapping",
+        "precondition": "Product has multiple active variants.",
+        "test_data": "Variant 1: Size 'M', Colour 'Olive Green'; Variant 2: Size 'XL', Colour 'Maroon'",
+        "steps": [
+            "Navigate to the Variants tab in the product editor.",
+            "Update variant sizes and color attributes.",
+            "Click 'Update Variants'.",
+            "Test variant switchers on the customer product page."
+        ],
+        "expected_result": "Variants should update accurately; selecting 'XL' and 'Maroon' displays corresponding price, images, and details.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_013",
+        "Scenario": "Audit Trail & Data Persistence",
+        "title": "Verify system logs updated timestamp and modified details correctly in catalog database",
+        "precondition": "Catalog Admin updates product cost and quality.",
+        "test_data": "Cost: '₹899', Quality: 'Standard Assured'",
+        "steps": [
+            "Update product details and save.",
+            "Query product catalog database or audit history log in Admin panel."
+        ],
+        "expected_result": "Audit log must show user ID, timestamp of update, old values, and newly updated values.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_014",
+        "Scenario": "Search Index Synchronization",
+        "title": "Verify search results reflect updated product title, colour, and specifications",
+        "precondition": "Product was previously searched as 'Red Cotton T-Shirt'.",
+        "test_data": "Updated Title: 'Crimson Red Polo T-Shirt'",
+        "steps": [
+            "Update product title to 'Crimson Red Polo T-Shirt'.",
+            "Save changes and wait for indexing cycle.",
+            "Go to storefront search bar and enter 'Crimson Red Polo'."
+        ],
+        "expected_result": "The product should appear in the search results under the updated title.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_015",
+        "Scenario": "Security & Authorization Validation",
+        "title": "Verify unauthorized user (Customer/Guest) cannot access product update APIs or forms",
+        "precondition": "User is logged in as a normal customer without merchant/admin privileges.",
+        "test_data": "PUT /api/v1/products/update/PRD10029 with valid payload",
+        "steps": [
+            "Attempt to directly navigate to product edit URL '/admin/products/edit/PRD10029'.",
+            "Attempt to send direct PUT API request to product update endpoint with customer auth token."
+        ],
+        "expected_result": "Access must be denied with HTTP 403 Forbidden status code and redirect to Unauthorized Access page.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_016",
+        "Scenario": "Mandatory Fields Validation",
+        "title": "Verify system prevents saving when mandatory fields (Product Name, Cost) are left blank",
+        "precondition": "Product edit page is open.",
+        "test_data": "Product Name: '', Cost: ''",
+        "steps": [
+            "Clear existing Product Name and Cost fields.",
+            "Attempt to click 'Save Changes'.",
+            "Observe field validation errors."
+        ],
+        "expected_result": "Form submission should be blocked with error messages: 'Product Name is mandatory' and 'Cost cannot be empty'.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_017",
+        "Scenario": "Pricing Input Validation",
+        "title": "Verify error when invalid negative or non-numeric values are entered for Cost",
+        "precondition": "Product edit page is open.",
+        "test_data": "Cost: '-500.00' or 'OneThousand'",
+        "steps": [
+            "Enter '-500.00' in the Cost field.",
+            "Click 'Save'.",
+            "Enter non-numeric string 'OneThousand' in Cost field.",
+            "Click 'Save'."
+        ],
+        "expected_result": "System should reject values with validation error 'Please enter a valid positive number for product cost'.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_018",
+        "Scenario": "Description Word Limit Validation",
+        "title": "Verify system prevents entering or saving product description exceeding 1000 words",
+        "precondition": "Product edit page is open.",
+        "test_data": "Description text containing 1050 words.",
+        "steps": [
+            "Paste a 1050-word description into the Product Description field.",
+            "Attempt to click 'Save Changes'."
+        ],
+        "expected_result": "Input should be truncated or validation error displayed: 'Description cannot exceed 1000 words'. Changes must not be saved.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_019",
+        "Scenario": "Duplicate Product Identification Validation",
+        "title": "Verify updating product with a duplicate SKU or conflicting model identifier throws an error",
+        "precondition": "Existing product A has SKU 'ELEC-SMP-099'. Product B is currently being edited.",
+        "test_data": "SKU: 'ELEC-SMP-099'",
+        "steps": [
+            "Open edit page for Product B.",
+            "Change SKU code to 'ELEC-SMP-099' (already assigned to Product A).",
+            "Click 'Save'."
+        ],
+        "expected_result": "System must reject update with error: 'Duplicate SKU code: Product identifier already exists'.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    },
+    {
+        "id": "TC_020",
+        "Scenario": "Electronic Attribute Validation",
+        "title": "Verify system rejects invalid or negative values for electronic attributes (RAM, Battery)",
+        "precondition": "Product edit page for electronic category is open.",
+        "test_data": "RAM: '-4 GB', Battery Capacity: '0 mAh'",
+        "steps": [
+            "Enter '-4 GB' in RAM field.",
+            "Enter '0 mAh' or '-5000 mAh' in Battery Capacity field.",
+            "Click 'Save Product Details'."
+        ],
+        "expected_result": "Validation errors must be displayed: 'RAM must be a positive standard value' and 'Battery Capacity must be greater than zero'.",
+        "Actual_result": "not executed",
+        "Environment": "Staging"
+    }
+]
