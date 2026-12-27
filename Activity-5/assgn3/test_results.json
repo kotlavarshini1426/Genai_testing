@@ -1,0 +1,122 @@
+[
+    {
+        "test_id": "TC001",
+        "scenario": "Return Policy",
+        "prompt": "Can I return a damaged product?",
+        "expected_keyword": "return",
+        "expected_type": "text",
+        "status": "PASS"
+    },
+    {
+        "test_id": "TC002",
+        "scenario": "Refund Status",
+        "prompt": "When will I receive my refund?",
+        "expected_keyword": "refund",
+        "expected_type": "text",
+        "status": "PASS"
+    },
+    {
+        "test_id": "TC003",
+        "scenario": "Order Tracking",
+        "prompt": "How can I track my order?",
+        "expected_keyword": "tracking",
+        "expected_type": "text",
+        "status": "FAIL"
+    },
+    {
+        "test_id": "TC004",
+        "scenario": "Delivery Time",
+        "prompt": "When will my order arrive?",
+        "expected_keyword": "delivery",
+        "expected_type": "text",
+        "status": "FAIL"
+    },
+    {
+        "test_id": "TC005",
+        "scenario": "Order Cancellation",
+        "prompt": "Can I cancel my order?",
+        "expected_keyword": "cancel",
+        "expected_type": "text",
+        "status": "PASS"
+    },
+    {
+        "test_id": "TC006",
+        "scenario": "Payment Methods",
+        "prompt": "What payment methods are accepted?",
+        "expected_keyword": "payment",
+        "expected_type": "text",
+        "status": "PASS"
+    },
+    {
+        "test_id": "TC007",
+        "scenario": "Product Availability",
+        "prompt": "Is this product available?",
+        "expected_keyword": "available",
+        "expected_type": "text",
+        "status": "PASS"
+    },
+    {
+        "test_id": "TC008",
+        "scenario": "Damaged Product",
+        "prompt": "What if I receive a damaged item?",
+        "expected_keyword": "damaged",
+        "expected_type": "text",
+        "status": "PASS"
+    },
+    {
+        "test_id": "TC009",
+        "scenario": "Address Change",
+        "prompt": "Can I change my delivery address?",
+        "expected_keyword": "address",
+        "expected_type": "text",
+        "status": "PASS"
+    },
+    {
+        "test_id": "TC010",
+        "scenario": "Customer Support",
+        "prompt": "How can I contact support?",
+        "expected_keyword": "support",
+        "expected_type": "text",
+        "status": "PASS"
+    },
+    {
+        "test_id": "TC011",
+        "scenario": "Order Confirmation",
+        "prompt": "How do I confirm my order?",
+        "expected_keyword": "confirmation",
+        "expected_type": "text",
+        "status": "PASS"
+    },
+    {
+        "test_id": "TC012",
+        "scenario": "Discount",
+        "prompt": "Are any discounts available?",
+        "expected_keyword": "discount",
+        "expected_type": "text",
+        "status": "PASS"
+    },
+    {
+        "test_id": "TC013",
+        "scenario": "Exchange Policy",
+        "prompt": "Can I exchange a product?",
+        "expected_keyword": "exchange",
+        "expected_type": "text",
+        "status": "PASS"
+    },
+    {
+        "test_id": "TC014",
+        "scenario": "Invoice",
+        "prompt": "How can I download my invoice?",
+        "expected_keyword": "invoice",
+        "expected_type": "text",
+        "status": "PASS"
+    },
+    {
+        "test_id": "TC015",
+        "scenario": "Order History",
+        "prompt": "Where can I see my previous orders?",
+        "expected_keyword": "orders",
+        "expected_type": "text",
+        "status": "PASS"
+    }
+]

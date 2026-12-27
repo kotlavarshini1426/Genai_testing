@@ -1,0 +1,20 @@
+[project]
+name = "assgn6"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "varshini", email = "varshukpng@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai>=2.33.0",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+assgn6 = "assgn6:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
